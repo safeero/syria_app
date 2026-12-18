@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "755048863424",
+    "firebase_url": "https://syria-app-default-rtdb.firebaseio.com",
+    "project_id": "syria-app",
+    "storage_bucket": "syria-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755048863424:android:f0a7b075a0af68f48cbf25",
+        "android_client_info": {
+          "package_name": "com.example.syriaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc9xZZ7Oh9kCedzcBiadJemIWBv68Kn2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
