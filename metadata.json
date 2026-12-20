@@ -1,0 +1,11 @@
+{
+  "name": "Remix سيريا أب الذهبي - SyriaApp",
+  "description": "تطبيق مراسلة عربي متكامل بتصميم واتساب الذهبي وعمر مع مكالمات صوت وفيديو، نغمات ورنات، خلفية دمشقية، وحزمة بناء APK جاهزة لـ GitHub.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
